@@ -1,5 +1,7 @@
 # Spring Boot WebSocket Chat Application
 
+![WEB_SOCKET_APP](./project.png)
+
 A real-time chat application built with Spring Boot, WebSocket (STOMP), and SockJS. This application allows users to join a public chat room and exchange messages in real-time.
 
 ## Features
@@ -28,7 +30,7 @@ A real-time chat application built with Spring Boot, WebSocket (STOMP), and Sock
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository-url>
+    git clone https://github.com/boiar/spring-boot-web-socket-chat-app.git
     cd chat
     ```
 
